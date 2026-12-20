@@ -25,6 +25,7 @@ I don't default to AI, automation, or a new system just because one is available
 - **`frameworks/`**: the reasoning tools I actually use before I build anything: [Foundry](frameworks/foundry.md), the pre-build workshop I run ideas through, and [How I Build](frameworks/how-i-build.md), the shorter set of operating principles behind all of it.
 - **`builds/`**: write-ups of real things I've built:
   - [CraftCatcher](builds/craftcatcher/README.md): a booth-side lead-capture tool for my wife's craft business, fast notes in, AI-structured request out, nothing invented that wasn't said.
+  - [Workbench](builds/workbench/README.md): a personal tool for keeping track of ongoing work, seeing what needs attention and keeping a record of what I've accomplished.
 
   This repo documents the product thinking behind these builds; it isn't a source-code archive.
 - **`case-studies/`**: enterprise case studies available for discussion rather than published here. The folder [README](case-studies/README.md) summarizes the types of problems I've worked on.
