@@ -26,3 +26,7 @@ __pycache__/
 .DS_Store
 .vscode/
 .idea/
+
+# Local agent permission files (machine-specific)
+**/.claude/settings.local.json
+CLAUDE.local.md
